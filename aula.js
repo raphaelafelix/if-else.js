@@ -129,3 +129,19 @@ if(cor=="verde"){
 } else {
     console.log("Erro! Escolha verde, amarelo ou vermelho")
 }
+
+
+// EXTRA
+let media = 5.4
+let faltas = 21
+if(media<5 && faltas>20){
+    console.log("Reprovado")
+} else if (media>=5 && faltas > 20 || media<=6.9 && faltas > 20){
+    console.log("Reprovado!")
+} else if(media>7 && faltas>20){
+    console.log("Reprovado")
+} else if(media>9 && faltas<5){
+    console.log("Aprovado com excelência!!")
+}
+
+
